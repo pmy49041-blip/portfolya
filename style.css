@@ -1,0 +1,408 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 1148px;
+    margin: 0 auto;
+}
+.portfolya-nav{
+    margin-top: 36px;
+    display: flex;
+    gap: 300px;
+}
+
+.portfolya-heder{
+    margin-bottom: 40px;
+}
+.portfolya-heder-namr{
+    font-family: monospace ;
+    transition: all .3s linear;
+}
+
+.portfolya-heder-namr:hover{
+color: #2563eb;
+}
+
+span{
+    color:#2563eb;
+}
+
+.nav-lis{
+    display: flex;
+    list-style-type: none;
+    gap: 35px;
+
+    margin-top: 3px;
+}
+
+.nav-link{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #2563eb;
+    
+}
+
+.nav-li{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    transition: all .2s linear;
+}
+
+.nav-li:hover{
+    color: #2563eb;
+}
+
+.ozim{
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 100px;
+}
+
+.ozim-haqimda{
+    display: flex;
+
+}
+
+
+.ozim-rasm{
+    width: 290px;
+    height: 290px;
+    border-radius: 50%;
+    
+    
+    object-fit: cover;
+    margin-top: 130px;
+    
+}
+
+.ozim-name,.kim-name,.oilam-name{
+    
+    color: #2563eb;
+    font-family: Inter;
+  
+    
+}
+
+.ozim-title{
+    font-family: Inter;
+  font-weight: 700;
+  
+  font-size: 50px;
+width: 700px;
+  line-height: 70px;
+}
+
+.ozim-info{
+     font-family: Hind Madurai;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 27px;
+    letter-spacing: 0%;
+    color: #150101;
+    opacity: 0.6;
+    width: 400px;
+}
+
+.ozim-btn{
+     display: inline-block;
+  background: #2563eb;
+  color: #fff;
+  padding: 14px 28px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+}
+
+.kim{
+    margin-top: 150px;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    margin-bottom: 100px;
+}
+
+.kim-title{
+font-family: Inter;
+margin-top: 5px;
+margin-bottom: 50px;
+}
+.kim-info{
+     font-family: Hind Madurai;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 27px;
+    letter-spacing: 0%;
+    color: #150101;
+    opacity: 1;
+    width: 650px;
+    margin-bottom: 20px;
+}
+
+.kim-btns{
+    display: flex;
+    gap: 20px;
+}
+
+.kim-btn,.loiyha-btn1{
+  border: 1px solid gray;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  color:black;  
+  opacity: .7; 
+  background: none;
+}
+
+.zayni{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.oila{
+    margin-top: 100px;
+
+    gap: 10px;
+}
+.oilam-info{
+    font-family: Inter;
+    margin-top: 10px;
+}
+
+.oilam-photo{
+    width: 100%;
+  height: 220px;
+object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 48px; 
+  margin-top: 70px; 
+  
+}
+.oilam-cards{
+    display: flex;
+    gap: 40px;
+}
+.oilam-card{
+  background: linear-gradient(135deg,  #ffffff);
+    border-radius: 20px;
+    padding: 30px;
+    transition: all .3s linear;
+}
+.oilam-card:hover{
+    transform: scale(1.1);
+     background: linear-gradient(135deg, #ffffff, #dbeafe, #fbcfe8);
+}
+.ota{
+      width: 84px;
+  height: 84px;
+  object-fit: cover;
+  border-radius: 50%;
+
+}
+
+.ona{
+      width: 84px;
+  height: 84px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.singil{
+      width: 84px;
+  height: 84px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.oilam-card{
+    
+  
+    padding: 30px;
+    border-radius: 20px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.ota-name{
+font-family: Inter;
+margin-bottom: 4px;
+}
+
+.ota-title{
+    font-family: monospace;
+    color: #2563eb;
+
+    margin-bottom: 4px;
+}
+
+.ota-info{
+ font-size: 14px;
+  color: gray;
+  opacity: .6;
+}
+
+.ota,.ona,.singil{
+    margin-top: 7px;
+}
+.z{
+     text-decoration: none;
+  color: gray;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.loiyha{
+
+    margin-top: 50px;
+    align-items: flex-start;
+    display: flex;
+    flex-direction: column;
+}
+
+.loiyha-name{
+    font-family: Inter;
+    color: #2563eb;
+    margin-bottom: 8px;
+}
+
+.loiyha-title{
+font-family: Inter;
+color: #150101;
+}
+
+
+
+
+.loiyha-cards{
+    gap: 90px;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    margin-top: 50px;
+}
+
+.loiyha-card{
+    display: flex;
+    gap: 10px;
+    border:  1px solid   gray;
+    border-radius: 11px;
+ align-items: center;
+transition: all .3s linear;
+padding: auto;
+
+}
+
+.loiyha-card:hover{
+    transform: scale(1.1);
+     background: linear-gradient(135deg, #ffffff, #dbeafe, #fbcfe8);
+}
+
+
+
+
+.loiyha-card-left{
+gap: 8px;
+align-items: flex-start;
+display: flex;
+flex-direction: column;
+}
+
+.card-left-name{
+    font-family: Inter;
+    color: #150101;
+    margin-bottom: 8px;
+}
+
+.loiyha-btns1{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 8px;
+
+}
+.card-left-title{
+    font-family: Inter;
+    opacity: .6;
+    margin-bottom: 8px;
+    width: 400px;
+}
+
+.loiyha-btn1{
+  
+     background:rgb(219, 219, 254) ;
+  
+}
+
+
+.loiyha-btn-2{
+    background:rgb(219, 219, 254) ;
+    width: 100px;
+    height: 47px;
+    border:1px solid gray;
+    border-radius: 7px;
+    margin-bottom: 4px;
+}
+
+.football-img{
+     
+  height: 170px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-top: 4px;
+}
+.boglanish{
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.boglanish-left{
+   margin-left: 100px; 
+   margin-top: 160px;
+}
+.boglanish-section{
+    display: flex;
+}
+label{
+     font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+}
+
+input{
+      width: 400px;
+ padding: 14px 12px;
+  border: 1px solid gray;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 15px;
+}
+textarea{
+     resize: vertical; 
+     min-height: 120px;
+     min-width: 400px; 
+}
+
+.xabar-btn{
+    width: 400px;
+    height: 50px;
+    background: #2563eb
+    ;
+    margin-top: 30px;
+    border: none;
+    border-radius: 6px;
+}
+.xabar-btn-name{
+    color: #fff;
+    font-family: Inter;
+}
+body{
+  
+     background: linear-gradient(135deg, #ffffff, #dbeafe, #fbcfe9);
+     width: 100%;
+     
+}
